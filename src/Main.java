@@ -31,5 +31,5 @@ void main() {
 
    String ans="";
    ans='0'+ans;
-   System.out.println(ans);
+   System.out.println((char)(0+'0'));
 }
